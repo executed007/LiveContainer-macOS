@@ -27,36 +27,36 @@ emulation and no virtual machine: apps run at full speed.
 <tr>
 <td width="50%" valign="top">
 
-### 📦 Containers
+### Containers
 Every app can have several data containers, each with its own logins, keychain, preferences and files: work and
-personal accounts, or a clean profile for testing. Open them **side by side**, each in its own window.
+personal accounts, or a clean profile for testing. Open them side by side, each in its own window.
 
-### 🪟 Real Mac apps
+### Real Mac apps
 Each app gets its own process, Dock icon and menu bar name. *Add to Applications* puts it in Launchpad and Spotlight.
 Links and sign-in callbacks for the app's URL schemes open the right app.
 
-### ⚡️ Fast installs and painless updates
+### Fast installs and updates
 Binaries are converted and signed in parallel, and copies are APFS clones: a 520 MB app installs in about 8 seconds.
 Updating keeps containers, keychain and settings, and doesn't trigger new permission prompts.
 
 </td>
 <td width="50%" valign="top">
 
-### 🧩 Tweaks
+### Tweaks
 LiveContainer's TweakLoader with CydiaSubstrate. Global tweaks load into every app, and tweak sets load into the apps
 that choose them. iOS tweaks are converted when you add them.
 
-### 🎛 Per-app settings
+### Per-app settings
 Window size and full-height layout, a volume control for each app, arrow keys through swipe feeds, and a portrait
 camera image that stays upright. From LiveContainer: hide LiveContainer from the app, report another iOS SDK version,
 run in another language, and give each container its own identifierForVendor.
 
-### 🗂 Preferences editor and backups
+### Preferences editor and backups
 Edit an app's settings in any container with a built-in plist editor. Back up a container, logins and keychain
 included, to a file, and restore it as a new container on this Mac or another. You can also clear caches and reset
 the app's macOS permissions.
 
-### ⌨️ Scriptable
+### Scriptable
 Everything the app does is also available from `lcmac`, the command-line tool.
 
 </td>
